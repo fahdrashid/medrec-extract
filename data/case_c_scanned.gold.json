@@ -1,0 +1,47 @@
+[
+  {
+    "page": 1,
+    "name": "Sertraline",
+    "dose": "50 mg",
+    "frequency": "once daily",
+    "start_date": "2025-05-14",
+    "prescriber": "Dr. Naomi Feld",
+    "status": "active"
+  },
+  {
+    "page": 1,
+    "name": "Omeprazole",
+    "dose": "20 mg",
+    "frequency": "every morning before breakfast",
+    "start_date": "2025-11-30",
+    "prescriber": "Dr. Luis Mora",
+    "status": "active"
+  },
+  {
+    "page": 1,
+    "name": "Gabapentin",
+    "dose": "300 mg",
+    "frequency": "three times daily",
+    "start_date": "2026-01-26",
+    "prescriber": "Dr. Luis Mora",
+    "status": "active"
+  },
+  {
+    "page": 2,
+    "name": "Ibuprofen",
+    "dose": "600 mg",
+    "frequency": "every 8 hours",
+    "start_date": null,
+    "prescriber": null,
+    "status": "discontinued"
+  },
+  {
+    "page": 2,
+    "name": "Ondansetron",
+    "dose": "4 mg",
+    "frequency": "every 8 hours as needed",
+    "start_date": "2026-01-28",
+    "prescriber": "Dr. Naomi Feld",
+    "status": "active"
+  }
+]

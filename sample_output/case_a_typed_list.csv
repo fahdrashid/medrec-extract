@@ -1,0 +1,5 @@
+page,name,dose,frequency,start_date,prescriber,status,confidence,grounding,needs_review,review_reasons,quote
+1,Lisinopril,10 mg,once daily,2024-01-15,Dr. Elena Park,active,high,verified,False,,"Lisinopril 10 mg, once daily. Started 2024-01-15. Prescriber: Dr. Elena Park"
+1,Metformin,500 mg,twice daily with meals,2023-06-02,Dr. Elena Park,active,high,verified,False,,"Metformin 500 mg, twice daily with meals. Started 2023-06-02. Prescriber: Dr. Elena Park"
+1,Atorvastatin,20 mg,nightly,2022-11-20,Dr. Samuel Ortiz,active,high,verified,False,,"Atorvastatin 20 mg, nightly. Started 2022-11-20. Prescriber: Dr. Samuel Ortiz"
+1,Levothyroxine,75 mcg,every morning,2019-08-05,Dr. Elena Park,active,high,verified,False,,"Levothyroxine 75 mcg, every morning. Started 2019-08-05. Prescriber: Dr. Elena Park"

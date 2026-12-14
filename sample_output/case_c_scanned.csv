@@ -1,0 +1,6 @@
+page,name,dose,frequency,start_date,prescriber,status,confidence,grounding,needs_review,review_reasons,quote
+1,Sertraline,50 mg,once daily,2025-05-14,Dr. Naomi Feld,active,high,no_text_layer,True,scanned page: quote cannot be checked against a text layer,"Sertraline 50 mg, once daily. Started 2025-05-14. Prescriber: Dr. Naomi Feld"
+1,Omeprazole,20 mg,every morning before breakfast,2025-11-30,Dr. Luis Mora,active,high,no_text_layer,True,scanned page: quote cannot be checked against a text layer,"Omeprazole 20 mg, every morning before breakfast. Started 2025-11-30. Prescriber: Dr. Luis Mora"
+1,Gabapentin,300 mg,three times daily,2026-01-26,Dr. Luis Mora,active,high,no_text_layer,True,scanned page: quote cannot be checked against a text layer,"Gabapentin 300 mg, three times daily. Started 2026-01-26. Prescriber: Dr. Luis Mora"
+2,Ibuprofen,600 mg,every 8 hours,,,discontinued,high,no_text_layer,True,scanned page: quote cannot be checked against a text layer,"Ibuprofen 600 mg, every 8 hours. Discontinued 2026-01-27 (stomach pain)."
+2,Ondansetron,4 mg,every 8 hours as needed,2026-01-28,Dr. Naomi Feld,active,high,no_text_layer,True,scanned page: quote cannot be checked against a text layer,"Ondansetron 4 mg, every 8 hours as needed. Started 2026-01-28. Prescriber: Dr. Naomi Feld"

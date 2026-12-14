@@ -1,0 +1,83 @@
+{
+  "file": "case_b_narrative_chart.pdf",
+  "model": "claude-opus-5-5",
+  "failed_pages": [],
+  "medications": [
+    {
+      "name": "Apixaban",
+      "dose": "5 mg",
+      "frequency": "BID",
+      "start_date": "2025-09-03",
+      "prescriber": "Dr. Priya Raman",
+      "status": "active",
+      "quote": "Dr. Priya Raman started Apixaban 5 mg BID on 2025-09-03 after the cardiology consult.",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "name": "Metoprolol succinate",
+      "dose": "50 mg",
+      "frequency": "daily",
+      "start_date": "2025-09-03",
+      "prescriber": "Dr. Priya Raman",
+      "status": "active",
+      "quote": "Continues Metoprolol succinate 50 mg daily, started 2025-09-03 by Dr. Priya Raman.",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "name": "Amlodipine",
+      "dose": "5 mg",
+      "frequency": "once daily",
+      "start_date": "2026-02-11",
+      "prescriber": "Dr. Hannah Cole",
+      "status": "active",
+      "quote": "Dr. Hannah Cole started Amlodipine 5 mg once daily on 2026-02-11.",
+      "confidence": "high",
+      "page": 2,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "name": "Hydrochlorothiazide",
+      "dose": "25 mg",
+      "frequency": "daily",
+      "start_date": null,
+      "prescriber": null,
+      "status": "discontinued",
+      "quote": "Hydrochlorothiazide 25 mg daily was discontinued on 2026-02-11 due to low potassium.",
+      "confidence": "high",
+      "page": 2,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "name": "Acetaminophen",
+      "dose": null,
+      "frequency": "as needed",
+      "start_date": null,
+      "prescriber": null,
+      "status": "active",
+      "quote": "Takes Acetaminophen as needed for knee pain.",
+      "confidence": "high",
+      "page": 2,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    }
+  ],
+  "usage": {
+    "calls": 3,
+    "input_tokens": 12561,
+    "output_tokens": 568,
+    "usd": 0.0616
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "page": 1,
+    "name": "Apixaban",
+    "dose": "5 mg",
+    "frequency": "BID",
+    "start_date": "2025-09-03",
+    "prescriber": "Dr. Priya Raman",
+    "status": "active"
+  },
+  {
+    "page": 1,
+    "name": "Metoprolol succinate",
+    "dose": "50 mg",
+    "frequency": "daily",
+    "start_date": "2025-09-03",
+    "prescriber": "Dr. Priya Raman",
+    "status": "active"
+  },
+  {
+    "page": 2,
+    "name": "Amlodipine",
+    "dose": "5 mg",
+    "frequency": "once daily",
+    "start_date": "2026-02-11",
+    "prescriber": "Dr. Hannah Cole",
+    "status": "active"
+  },
+  {
+    "page": 2,
+    "name": "Hydrochlorothiazide",
+    "dose": "25 mg",
+    "frequency": "daily",
+    "start_date": null,
+    "prescriber": null,
+    "status": "discontinued"
+  },
+  {
+    "page": 2,
+    "name": "Acetaminophen",
+    "dose": null,
+    "frequency": "as needed",
+    "start_date": null,
+    "prescriber": null,
+    "status": "active"
+  }
+]

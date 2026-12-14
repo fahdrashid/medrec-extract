@@ -1,0 +1,69 @@
+{
+  "file": "case_a_typed_list.pdf",
+  "model": "claude-opus-5-5",
+  "failed_pages": [],
+  "medications": [
+    {
+      "name": "Lisinopril",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2024-01-15",
+      "prescriber": "Dr. Elena Park",
+      "status": "active",
+      "quote": "Lisinopril 10 mg, once daily. Started 2024-01-15. Prescriber: Dr. Elena Park",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "name": "Metformin",
+      "dose": "500 mg",
+      "frequency": "twice daily with meals",
+      "start_date": "2023-06-02",
+      "prescriber": "Dr. Elena Park",
+      "status": "active",
+      "quote": "Metformin 500 mg, twice daily with meals. Started 2023-06-02. Prescriber: Dr. Elena Park",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "name": "Atorvastatin",
+      "dose": "20 mg",
+      "frequency": "nightly",
+      "start_date": "2022-11-20",
+      "prescriber": "Dr. Samuel Ortiz",
+      "status": "active",
+      "quote": "Atorvastatin 20 mg, nightly. Started 2022-11-20. Prescriber: Dr. Samuel Ortiz",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "name": "Levothyroxine",
+      "dose": "75 mcg",
+      "frequency": "every morning",
+      "start_date": "2019-08-05",
+      "prescriber": "Dr. Elena Park",
+      "status": "active",
+      "quote": "Levothyroxine 75 mcg, every morning. Started 2019-08-05. Prescriber: Dr. Elena Park",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "verified",
+      "needs_review": false,
+      "review_reasons": []
+    }
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 4285,
+    "output_tokens": 496,
+    "usd": 0.0271
+  }
+}

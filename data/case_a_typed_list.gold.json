@@ -1,0 +1,38 @@
+[
+  {
+    "page": 1,
+    "name": "Lisinopril",
+    "dose": "10 mg",
+    "frequency": "once daily",
+    "start_date": "2024-01-15",
+    "prescriber": "Dr. Elena Park",
+    "status": "active"
+  },
+  {
+    "page": 1,
+    "name": "Metformin",
+    "dose": "500 mg",
+    "frequency": "twice daily with meals",
+    "start_date": "2023-06-02",
+    "prescriber": "Dr. Elena Park",
+    "status": "active"
+  },
+  {
+    "page": 1,
+    "name": "Atorvastatin",
+    "dose": "20 mg",
+    "frequency": "nightly",
+    "start_date": "2022-11-20",
+    "prescriber": "Dr. Samuel Ortiz",
+    "status": "active"
+  },
+  {
+    "page": 1,
+    "name": "Levothyroxine",
+    "dose": "75 mcg",
+    "frequency": "every morning",
+    "start_date": "2019-08-05",
+    "prescriber": "Dr. Elena Park",
+    "status": "active"
+  }
+]

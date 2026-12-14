@@ -1,0 +1,93 @@
+{
+  "file": "case_c_scanned.pdf",
+  "model": "claude-opus-5-5",
+  "failed_pages": [],
+  "medications": [
+    {
+      "name": "Sertraline",
+      "dose": "50 mg",
+      "frequency": "once daily",
+      "start_date": "2025-05-14",
+      "prescriber": "Dr. Naomi Feld",
+      "status": "active",
+      "quote": "Sertraline 50 mg, once daily. Started 2025-05-14. Prescriber: Dr. Naomi Feld",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "no_text_layer",
+      "needs_review": true,
+      "review_reasons": [
+        "scanned page: quote cannot be checked against a text layer"
+      ]
+    },
+    {
+      "name": "Omeprazole",
+      "dose": "20 mg",
+      "frequency": "every morning before breakfast",
+      "start_date": "2025-11-30",
+      "prescriber": "Dr. Luis Mora",
+      "status": "active",
+      "quote": "Omeprazole 20 mg, every morning before breakfast. Started 2025-11-30. Prescriber: Dr. Luis Mora",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "no_text_layer",
+      "needs_review": true,
+      "review_reasons": [
+        "scanned page: quote cannot be checked against a text layer"
+      ]
+    },
+    {
+      "name": "Gabapentin",
+      "dose": "300 mg",
+      "frequency": "three times daily",
+      "start_date": "2026-01-26",
+      "prescriber": "Dr. Luis Mora",
+      "status": "active",
+      "quote": "Gabapentin 300 mg, three times daily. Started 2026-01-26. Prescriber: Dr. Luis Mora",
+      "confidence": "high",
+      "page": 1,
+      "grounding": "no_text_layer",
+      "needs_review": true,
+      "review_reasons": [
+        "scanned page: quote cannot be checked against a text layer"
+      ]
+    },
+    {
+      "name": "Ibuprofen",
+      "dose": "600 mg",
+      "frequency": "every 8 hours",
+      "start_date": null,
+      "prescriber": null,
+      "status": "discontinued",
+      "quote": "Ibuprofen 600 mg, every 8 hours. Discontinued 2026-01-27 (stomach pain).",
+      "confidence": "high",
+      "page": 2,
+      "grounding": "no_text_layer",
+      "needs_review": true,
+      "review_reasons": [
+        "scanned page: quote cannot be checked against a text layer"
+      ]
+    },
+    {
+      "name": "Ondansetron",
+      "dose": "4 mg",
+      "frequency": "every 8 hours as needed",
+      "start_date": "2026-01-28",
+      "prescriber": "Dr. Naomi Feld",
+      "status": "active",
+      "quote": "Ondansetron 4 mg, every 8 hours as needed. Started 2026-01-28. Prescriber: Dr. Naomi Feld",
+      "confidence": "high",
+      "page": 2,
+      "grounding": "no_text_layer",
+      "needs_review": true,
+      "review_reasons": [
+        "scanned page: quote cannot be checked against a text layer"
+      ]
+    }
+  ],
+  "usage": {
+    "calls": 2,
+    "input_tokens": 8010,
+    "output_tokens": 632,
+    "usd": 0.0447
+  }
+}
